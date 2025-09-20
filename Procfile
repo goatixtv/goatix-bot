@@ -1,0 +1,1 @@
+worker: python goatix_bot.py
